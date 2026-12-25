@@ -1,15 +1,17 @@
-<h1 align="center">Hi 👋, I'm Ashmika Dilshan</h1>
-<h3 align="center">A passionate frontend developer from Sri Lanka</h3>
+# Ashmika Dilshan
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=ashmika2025&label=Profile%20views&color=0e75b6&style=flat" alt="ashmika2025" /> </p>
+I'm an undergraduate at **SLIIT** in Sri Lanka. I've chosen **Computer Systems and Network Engineering** as my specialization and I'm looking for an internship in networking or IT infrastructure.
 
-- 🌱 I’m currently learning **Java**
+## Featured project
 
-- 📫 How to reach me **ashmikadilshan90@gmail.com**
+### [Stock Master](https://github.com/ashmika2025/Stock-Master) · Inventory and invoicing
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+A JavaScript web application for managing products and invoices. To explore how it works, start with the [browser interface](https://github.com/ashmika2025/Stock-Master/tree/main/public), follow a request through the [Express routes](https://github.com/ashmika2025/Stock-Master/blob/main/server.js), then look at the [MongoDB models](https://github.com/ashmika2025/Stock-Master/blob/main/database.js).
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> </p>
+## Background
+
+- **Hardware** — NVQ Level 4 in Computer Hardware, Badulla Technical College
+- **Web development** — Certificate in Web Designing and Development, Ideacade Campus
+- **Current focus** — IP addressing, Linux fundamentals and network troubleshooting
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/ashmika-dilshan-730a4a323/)
