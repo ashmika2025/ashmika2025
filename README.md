@@ -16,11 +16,6 @@ My assigned module was customer account management in `UserService.java`. The ap
 ### [Stock Master](https://github.com/ashmika2025/Stock-Master) · Inventory and invoicing
 A shop owner can track stock, issue invoices and compare product sales. Follow a request from the [browser interface](https://github.com/ashmika2025/Stock-Master/tree/main/public) through the [Express routes](https://github.com/ashmika2025/Stock-Master/blob/main/server.js) to the [MongoDB models](https://github.com/ashmika2025/Stock-Master/blob/main/database.js).
 
-### [Generative AI lab](https://github.com/ashmika2025/AIML-Lab02) · IT2011
-Coursework based on the SLIIT faculty template. The lab covers prompt design and comparing model responses.
-
-[Exercise 2](https://github.com/ashmika2025/AIML-Lab02/tree/main/Exercise02) · [Exercise 3](https://github.com/ashmika2025/AIML-Lab02/tree/main/Exercise03) · [Exercise 4](https://github.com/ashmika2025/AIML-Lab02/tree/main/Exercise04) · [Exercise 5](https://github.com/ashmika2025/AIML-Lab02/tree/main/Exercise05)
-
 ## Background
 
 - **Hardware** — NVQ Level 4 in Computer Hardware, Badulla Technical College
