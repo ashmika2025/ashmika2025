@@ -13,8 +13,15 @@ My assigned module was customer account management in `UserService.java`. The ap
 
 [Project guide and team roles](https://github.com/ashmika2025/book-and-bloom-se1020/tree/master/Book-and-Bloom) · [Source code](https://github.com/ashmika2025/book-and-bloom-se1020/tree/master/Book-and-Bloom/src)
 
-### [Stock Master](https://github.com/ashmika2025/Stock-Master) · Inventory and invoicing
-A shop owner can track stock, issue invoices and compare product sales. Follow a request from the [browser interface](https://github.com/ashmika2025/Stock-Master/tree/main/public) through the [Express routes](https://github.com/ashmika2025/Stock-Master/blob/main/server.js) to the [MongoDB models](https://github.com/ashmika2025/Stock-Master/blob/main/database.js).
+### [Inventory Stock Management](https://github.com/ashmika2025/Inventory-Stock-Management) · Supplier management
+I worked on the supplier management backend and frontend, including JavaScript and CSS fixes. The project uses Java, HTML, CSS and JavaScript.
+
+[Backend changes](https://github.com/IT25102130/Inventory-Stock-Management/pull/21) · [Frontend changes](https://github.com/IT25102130/Inventory-Stock-Management/pull/22) · [JavaScript fix](https://github.com/IT25102130/Inventory-Stock-Management/pull/23) · [CSS fix](https://github.com/IT25102130/Inventory-Stock-Management/pull/24)
+
+### [Lumina Public Library](https://github.com/ashmika2025/lumina-library) · Member services
+I worked on the member module, including a redesign of the registration form. The six-person team built the library system with Java 21, Spring Boot, Thymeleaf and SQL Server.
+
+[My merged pull request](https://github.com/IT25102134/lumina-library/pull/26) · [Source code](https://github.com/ashmika2025/lumina-library/tree/main/src)
 
 ## Background
 
