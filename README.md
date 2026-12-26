@@ -6,22 +6,33 @@ I'm an IT undergraduate with a background in computer hardware. I'm looking for 
 
 ## Selected projects
 
+Try the live demos with sample data only. Demo records can reset, and a sleeping app may take a moment to start. The screen previews are available independently.
+
 ### [Book & Bloom](https://github.com/ashmika2025/book-and-bloom-se1020) · Online bookstore
+
+**[Open live app](https://book-and-bloom-se1020-production.up.railway.app)** · [Desktop and mobile previews](https://ashmika2025.github.io/book-and-bloom-se1020/) · [Source code](https://github.com/ashmika2025/book-and-bloom-se1020)
+
 **My role — Users and customer accounts** · SE1020 · Six-person team
 
 My assigned module was customer account management in `UserService.java`. The application uses Java, Spring Boot and JSP. A shared repository interface lets the team switch between text files and MySQL without changing the service layer.
 
-[Project guide and team roles](https://github.com/ashmika2025/book-and-bloom-se1020/tree/master/Book-and-Bloom) · [Source code](https://github.com/ashmika2025/book-and-bloom-se1020/tree/master/Book-and-Bloom/src)
+[Project guide and team roles](https://github.com/ashmika2025/book-and-bloom-se1020/tree/master/Book-and-Bloom)
 
 ### [Inventory Stock Management](https://github.com/ashmika2025/Inventory-Stock-Management) · Supplier management
+
+**[Open live app](https://inventory-stock-management-production-e4236e21.up.railway.app)** · [Desktop and mobile previews](https://ashmika2025.github.io/Inventory-Stock-Management/) · [Source code](https://github.com/ashmika2025/Inventory-Stock-Management)
+
 I worked on the supplier management backend and frontend, including JavaScript and CSS fixes. The project uses Java, HTML, CSS and JavaScript.
 
 [Backend changes](https://github.com/IT25102130/Inventory-Stock-Management/pull/21) · [Frontend changes](https://github.com/IT25102130/Inventory-Stock-Management/pull/22) · [JavaScript fix](https://github.com/IT25102130/Inventory-Stock-Management/pull/23) · [CSS fix](https://github.com/IT25102130/Inventory-Stock-Management/pull/24)
 
 ### [Lumina Public Library](https://github.com/ashmika2025/lumina-library) · Member services
+
+**[Open live app](https://lumina-library-production.up.railway.app)** · [Desktop and mobile previews](https://ashmika2025.github.io/lumina-library/) · [Source code](https://github.com/ashmika2025/lumina-library)
+
 I worked on the member module, including a redesign of the registration form. The six-person team built the library system with Java 21, Spring Boot, Thymeleaf and SQL Server.
 
-[My merged pull request](https://github.com/IT25102134/lumina-library/pull/26) · [Source code](https://github.com/ashmika2025/lumina-library/tree/main/src)
+[My merged pull request](https://github.com/IT25102134/lumina-library/pull/26)
 
 ## Background
 
@@ -30,3 +41,4 @@ I worked on the member module, including a redesign of the registration form. Th
 - **Current focus** — IP addressing, Linux fundamentals and network troubleshooting
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/ashmika-dilshan-730a4a323/)
+
